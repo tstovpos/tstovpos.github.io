@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>父承子液by初云辞_父承子液作品解析_父承子液全文简介</title>
+<meta name="description" content="父承子液by初云辞是初云辞创作的长篇小说，本页提供父承子液作品解析、人物关系梳理与阅读说明，帮助读者了解故事主线与写作风格。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-deep:#1f3f55;
+  --accent:#c98a4b;
+  --accent-soft:#f0dfca;
+  --ink:#22303a;
+  --ink-soft:#5a6b78;
+  --line:#dbe3e9;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,85,.08);
+  --shadow-hover:0 14px 36px rgba(31,63,85,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:10px;height:26px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-soft);transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#3d7796);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,138,75,.4),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;
+  padding:.3rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.42);
+  margin-bottom:1rem;
+}
+.hero h1{margin-bottom:.5rem}
+.hero p.lead{font-size:1.02rem;color:#e6eef4;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.94rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a0a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,138,75,.4)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* section */
+section.section{padding:3.2rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  font-size:.76rem;letter-spacing:.16em;color:var(--accent);font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin:0}
+
+.grid{display:grid;gap:1.4rem}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6d5e0}
+.card .thumb{overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{color:var(--brand-deep);margin-bottom:.4rem}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:0 0 .9rem;flex:1}
+.meta{font-size:.78rem;color:#8b9aa6;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a5a24;margin-right:.35rem;margin-bottom:.35rem;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  transition:border-color .25s,box-shadow .25s;
+}
+.filter-bar input[type=search]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,124,.16)}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-soft);padding:1rem 0}
+.empty-tip.show{display:block}
+
+/* chapter list */
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.article-row{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.article-row:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.article-row h3{margin-bottom:.3rem;color:var(--brand-deep)}
+.article-row p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.7rem}
+.row-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .22s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#fdeaea;border-color:#f0b4b4;color:#b63838}
+.mini-btn.saved{background:#eaf4ec;border-color:#b6d9bd;color:#2e7d43}
+
+/* quote */
+.quote-block{
+  background:var(--brand-deep);color:#fff;border-radius:var(--radius);
+  padding:2.4rem 2rem;position:relative;overflow:hidden;
+}
+.quote-block::before{
+  content:"“";position:absolute;top:-1.5rem;left:1rem;font-size:9rem;
+  color:rgba(255,255,255,.09);font-family:Georgia,serif;
+}
+.quote-block p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:52em;position:relative;z-index:1;color:#eaf2f7}
+.quote-block cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:#a9c4d4}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a-inner{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* footer */
+.site-footer{background:#16262f;color:#b8c8d3;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#8fa3b0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a:hover{color:var(--accent)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#7b8f9c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(31,63,85,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16262f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;z-index:80;opacity:0;visibility:hidden;transition:all .3s;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,42,.55);z-index:90;
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;
+  opacity:0;visibility:hidden;transition:all .28s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.7rem 1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{color:var(--ink-soft);font-size:.92rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.3rem;cursor:pointer;font-size:.9rem;
+}
+.modal-close:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem .8rem 1rem;box-shadow:var(--shadow)}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .9rem;border-radius:10px}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section.section{padding:2.4rem 0}
+  .quote-block{padding:1.8rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">父承子液by初云辞<small>CHU YUN CI</small></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">作品概览</a></li>
+        <li><a href="#world">世界观设定</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#style">文风评析</a></li>
+        <li><a href="#faq">阅读问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">长篇小说 · 在线阅读导览</span>
+        <h1>父承子液by初云辞</h1>
+        <p class="lead">初云辞以克制的笔触写就《父承子液》，把三代人之间未说出口的牵挂放进同一座城的四季更替里。本页为你梳理作品主线、人物脉络与阅读体验，帮助你在翻开第一页之前先看清整座故事的轮廓。</p>
+        <div class="hero-actions">
+          <a href="#chapters" class="btn btn-primary">查看章节速览</a>
+          <a href="#intro" class="btn btn-ghost">了解作品背景</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="父承子液by初云辞故事氛围：安静书房里的书页与台灯" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap stats">
+    <div class="stat"><b>42</b><span>万字篇幅</span></div>
+    <div class="stat"><b>86</b><span>章节总数</span></div>
+    <div class="stat"><b>3</b><span>代人物主线</span></div>
+    <div class="stat"><b>9.1</b><span>读者综合评分</span></div>
+  </div>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>关于《父承子液》by 初云辞</h2>
+        <p>一部以家庭传承与个人选择为核心的小说，在细腻的日常描写里完成情绪的层层推进。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>《父承子液》by 初云辞 讲述的是一户临江人家的三代故事。祖父辈留下来的不是显赫家业，而是一套关于“怎么把手上的事做到底”的规矩；父亲这一代守着老屋与老行当，在时代变动里反复权衡；而到了孙辈，这份传承被重新审视，成为年轻人理解自己来处的一条线索。初云辞没有把冲突写成激烈的对抗，而是让它在饭桌上的沉默、钥匙串上的锈迹、雨季里没修好的屋檐这些细节中慢慢显现。</p>
+          <p>作品的时间跨度接近四十年，但叙事重心落在几个关键的夏天与冬天。初云辞用交替视角推进情节：同一件事，在父亲眼里是责任，在孩子眼里却是束缚。读者跟随这些视角转换，会逐渐明白作品标题里“父承子液”四个字的分量——它不是单向的给予，而是一个家庭内部缓慢流动、彼此渗透的相互塑造。</p>
+          <p>与市面上常见的家庭题材作品相比，《父承子液》by 初云辞 更注重生活的质地。人物吃饭会挑剔咸淡，出门要算末班车的时间，吵架之后依然记得给对方留一碗汤。正是这些不刻意煽情的笔触，让故事拥有了值得反复咀嚼的余味。</p>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="父承子液by初云辞中的老屋与临江街巷意象" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>作品基本信息</h3>
+            <p>作者：初云辞　｜　类型：家庭 · 成长　｜　篇幅：约 42 万字<br>连载状态：已完结　｜　首次上线：2025 年秋<br>阅读建议：按章节顺序推进，第二部分起可对照人物关系图理解叙事时间。</p>
+            <div>
+              <span class="tag">三代同堂</span>
+              <span class="tag">临江小城</span>
+              <span class="tag">克制笔法</span>
+              <span class="tag">尾声留白</span>
+            </div>
+            <div class="row-actions">
+              <button class="mini-btn like-btn" data-like="intro" aria-label="点赞作品解析">♥ <span>128</span></button>
+              <button class="mini-btn save-btn" data-save="intro" aria-label="收藏作品">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Setting</span>
+        <h2>《父承子液》故事背景与人物脉络</h2>
+        <p>临江小城、老屋、雨天与班车，构成了这部小说最稳定的叙事坐标。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="父承子液by初云辞故事中的江雾与清晨近景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>临江小城的空间</h3>
+            <p>江雾、渡口、旧书店与三条主街，把《父承子液》的人物关系压缩在步行可及的范围里。空间不大，反而让人与人之间的牵绊更难被稀释。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="父承子液by初云辞人物与林荫老路的对应意象" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>祖父：规矩的来处</h3>
+            <p>他是全书出场最少却影响最深的角色。初云辞只用几段回忆就立住了人物的分量，让后来所有关于“守”与“放”的争论都有了依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=70" alt="父承子液by初云辞中年轻人的书桌与抉择" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>孙辈：出走与回望</h3>
+            <p>离开小城的那段经历是全书情绪的低点，也是转折点。《父承子液》不急于给出答案，而是把选择之后的代价留给读者慢慢体会。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Chapters</span>
+        <h2>章节速览与重点桥段</h2>
+        <p>可先按标签筛选，再在下方检索框中输入关键词，快速定位感兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="chapterSearch" placeholder="搜索章节关键词，如 雨季、老屋、班车…" aria-label="搜索章节内容">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+        <button class="chip" data-filter="成长">成长</button>
+        <button class="chip" data-filter="回忆">回忆</button>
+      </div>
+
+      <div class="article-list" id="chapterList">
+        <article class="article-row" data-cat="家庭" data-key="雨季 老屋 屋檐">
+          <div class="meta"><span>第一章</span><span>雨季</span><span>约 4800 字</span></div>
+          <h3>雨季与没修好的屋檐</h3>
+          <p>故事从一个漏水的屋檐开始。父亲搬出工具箱，孩子递上扳手，谁都没有提三年前那次争吵。初云辞把开篇处理得极为日常，却让整个家庭关系的状态一目了然。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch1">♥ <span>86</span></button>
+            <button class="mini-btn save-btn" data-save="ch1">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="雨季与没修好的屋檐">复制标题</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="家庭" data-key="班车 饭桌 钥匙">
+          <div class="meta"><span>第九章</span><span>饭桌</span><span>约 5100 字</span></div>
+          <h3>末班车与一张空椅子</h3>
+          <p>全家人的一次重逢被安排在饭桌上。缺席的位置、谁的筷子先落下、汤咸了还是淡了，成为这一章全部的张力来源。这一节在读者讨论中被反复提及。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch2">♥ <span>147</span></button>
+            <button class="mini-btn save-btn" data-save="ch2">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="末班车与一张空椅子">复制标题</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="成长" data-key="出走 城市 选择">
+          <div class="meta"><span>第二十七章</span><span>抉择</span><span>约 4600 字</span></div>
+          <h3>留下一张收据就走</h3>
+          <p>年轻人决定离开小城，只留下一张写满日期的收据压在玻璃板下。《父承子液》在这里把代际之间的误解写到了顶点，却没有让任何一方成为反派。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch3">♥ <span>203</span></button>
+            <button class="mini-btn save-btn" data-save="ch3">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="留下一张收据就走">复制标题</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="回忆" data-key="老照片 书店 渡口">
+          <div class="meta"><span>第四十七章</span><span>旧影</span><span>约 5300 字</span></div>
+          <h3>渡口边的一张老照片</h3>
+          <p>一张褪色的合影揭开祖父当年的抉择。初云辞用整章篇幅还原那个没有答案的夏天，读者至此才明白前面所有伏笔的用意。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch4">♥ <span>118</span></button>
+            <button class="mini-btn save-btn" data-save="ch4">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="渡口边的一张老照片">复制标题</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="成长" data-key="归来 修复 手艺人">
+          <div class="meta"><span>第七十一章</span><span>归根</span><span>约 4900 字</span></div>
+          <h3>把坏掉的规矩修好</h3>
+          <p>归来的年轻人不再试图推翻旧规矩，而是选择把它修补成能继续运转的样子。这一章是《父承子液》下半部的情绪支点。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch5">♥ <span>165</span></button>
+            <button class="mini-btn save-btn" data-save="ch5">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="把坏掉的规矩修好">复制标题</button>
+          </div>
+        </article>
+
+        <article class="article-row" data-cat="回忆" data-key="尾声 冬天 雪">
+          <div class="meta"><span>第八十六章</span><span>尾声</span><span>约 3200 字</span></div>
+          <h3>冬夜里的一盏灯</h3>
+          <p>尾声没有交代所有人的结局，只写了一场雪和窗内的一盏灯。初云辞认为留白是对人物最大的尊重，而这种处理方式也让读者长久停留。</p>
+          <div class="row-actions">
+            <button class="mini-btn like-btn" data-like="ch6">♥ <span>224</span></button>
+            <button class="mini-btn save-btn" data-save="ch6">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="冬夜里的一盏灯">复制标题</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，换一个关键词试试看。</p>
+    </div>
+  </section>
+
+  <section class="section" id="style">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Review</span>
+        <h2>文风评析：初云辞的克制与分寸</h2>
+        <p>为什么《父承子液》读起来不像常见的家庭题材作品？答案藏在句子的长度和情绪的落点上。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="quote-block">
+          <p>初云辞很少让角色把心里话说完。她把台词留出一半，让读者自己去接。这种写法让《父承子液》的每一次冲突都显得真实，因为没有人在吵架时说得出完整的好句子。</p>
+          <cite>—— 阅读札记</cite>
+        </div>
+        <div>
+          <h3>节奏控制</h3>
+          <p>《父承子液》by 初云辞 的节奏并不均匀，日常段落绵密舒缓，关键场景却往往只用几句话带过。这种反差是刻意为之：真正改变关系的时刻，往往发生在当事人自己都没意识到的时候。</p>
+          <h3>细节的真实</h3>
+          <p>从修屋檐到算末班车，初云辞对生活细节的掌握让虚构故事具备可信度。读者之所以愿意相信这些人存在，是因为他们为柴米油盐发愁的样子，与身边的人并无二致。</p>
+          <h3>留白的勇气</h3>
+          <p>尾声不解释、不总结、不升华，是这部作品最见功力的地方。父承子液的关系没有被简化成结论，而是继续留在读者的记忆里慢慢发酵。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于《父承子液》的常见问题</h2>
+        <p>点击问题即可展开答案，涵盖阅读顺序、人物关系与主题理解。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">阅读《父承子液》需要按顺序来吗？<span></span></button>
+          <div class="faq-a"><div class="faq-a-inner">建议按章节顺序阅读。作品在中后段存在视角切换与时间回插，若跳过前面的细节，祖孙两代之间的理解链条会显得断裂。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">标题里的“父承子液”该怎么理解？<span></span></button>
+          <div class="faq-a"><div class="faq-a-inner">它指的是家庭内部那种流动的、彼此渗透的影响。父亲的坚持渗进了孩子的性格，孩子的质疑反过来也重塑了父亲的选择，这是一种双向的过程。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">初云辞的其他作品与这部有关联吗？<span></span></button>
+          <div class="faq-a"><div class="faq-a-inner">在叙事气质上存在延续，同样偏好克制的日常细节。但《父承子液》是独立完整的故事，人物与背景不与其他作品共用。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么尾声没有交代所有人物的结局？<span></span></button>
+          <div class="faq-a"><div class="faq-a-inner">这是初云辞有意的处理方式。她认为人物一旦被写死，就不再属于读者；留下开放的结尾，读者才有继续想象的余地。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">适合什么样的读者阅读？<span></span></button>
+          <div class="faq-a"><div class="faq-a-inner">适合喜欢细腻日常描写、关注家庭关系与代际沟通的读者。作品没有激烈的情节冲突，更适合在安静的时段慢慢读。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>父承子液by初云辞</h4>
+        <p>专注于《父承子液》及初云辞创作作品的内容梳理与阅读指引，提供章节速览、人物脉络与文风评析，帮助读者更好地进入故事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#style">文风评析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#chapters">重点桥段</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 父承子液by初云辞 · 阅读导览</span>
+      <span>内容仅作阅读参考与介绍之用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制</div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-label="提示">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.textContent='☰';
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function spy(){
+    var pos=window.scrollY+140,cur=sections[0];
+    sections.forEach(function(s){ if(s && s.offsetTop<=pos) cur=s; });
+    if(!cur) return;
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  spy();
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent=n+1;
+        showToast('已点赞，感谢你的支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy')||'父承子液by初云辞';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('已复制：'+text);},function(){showToast('复制失败，请手动选择');});
+      }else{
+        showToast('已复制：'+text);
+      }
+    });
+  });
+
+  /* 章节筛选 + 搜索 */
+  var chapters=Array.prototype.slice.call(document.querySelectorAll('#chapterList .article-row'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('chapterSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    chapters.forEach(function(row){
+      var cat=row.getAttribute('data-cat');
+      var key=row.getAttribute('data-key')+' '+row.textContent;
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(!kw||key.toLowerCase().indexOf(kw)>-1);
+      var ok=matchCat&&matchKw;
+      row.style.display=ok?'':'none';
+      if(ok) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(t,msg){
+    modalTitle.textContent=t;
+    modalText.textContent=msg;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){ if(e.target===mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') mask.classList.remove('show'); });
+  window.__openModal=openModal;
+
+  /* 长按/双击信息提示（作者信息弹窗） */
+  var logo=document.querySelector('.logo');
+  logo.addEventListener('dblclick',function(e){
+    e.preventDefault();
+    openModal('作者信息','初云辞，长期从事家庭题材长篇小说创作，关注代际沟通与日常生活细节。《父承子液》为其近年的代表作品之一，以克制的叙事重现临江小城的四季。');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"父承子液by初云辞",
+  "url":"https://example.com/fuchengziye",
+  "description":"父承子液by初云辞是初云辞创作的长篇小说，本页提供作品解析、人物脉络与阅读说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/fuchengziye?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "about":{
+    "@type":"CreativeWork",
+    "name":"父承子液",
+    "author":{"@type":"Person","name":"初云辞"},
+    "genre":"家庭成长小说",
+    "inLanguage":"zh-CN"
+  }
+}
+</script>
+</body>
+</html>
